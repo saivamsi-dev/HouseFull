@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "housefull", "runtimeExecutable": "node", "runtimeArgs": ["tool/serve.mjs", "build/web_emulator", "5070"], "port": 5070 }
+  ]
+}
