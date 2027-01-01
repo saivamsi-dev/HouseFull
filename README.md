@@ -30,6 +30,7 @@ Open `http://localhost:5070/?as=Ravi` and `http://localhost:5070/?as=Sita` in tw
 
 ## Publish
 
-1. Publish the rules from `../LUDO`: `rules_test/node_modules/.bin/firebase deploy --only database`
-2. Put this folder on GitHub and import it in Vercel, which reads `vercel.json`.
-3. Add the new address in Firebase under Authentication > Settings > Authorized domains.
+Every push to `main` on GitHub goes live at https://housefull-psi.vercel.app through Vercel.
+
+- Rules changed? Publish them from `../LUDO`: `rules_test/node_modules/.bin/firebase deploy --only database`
+- New web address? Add it in Firebase under Authentication > Settings > Authorized domains.
