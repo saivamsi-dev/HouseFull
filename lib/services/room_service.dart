@@ -128,10 +128,9 @@ class RoomService {
 
   static const _now = ServerValue.timestamp;
 
-  DatabaseReference _room(String code) => _db.ref('housefull/rooms/$code');
-  DatabaseReference _user(String uid) => _db.ref('housefull/users/$uid');
+  DatabaseReference _room(String code) => _db.ref('rooms/$code');
+  DatabaseReference _user(String uid) => _db.ref('users/$uid');
 
-  /// Shared with Ludo Adda, so friends see one name in both games.
   DatabaseReference _name(String uid) => _db.ref('users/$uid/name');
 
   Stream<Room?> watch(String code) =>

@@ -23,7 +23,7 @@ bulbs, and Tambola tickets drawn as old coloured cinema tickets that you stamp.
 |---|---|---|
 | Own site or inside Ludo Adda | Own site | Own name, look and link |
 | Flutter like Ludo, or a plain web app | Flutter | Login, rooms and install guide already work there |
-| Own Firebase project or Ludo's | Ludo's (`ludo-ec2e0`) | Same login and player name, no new setup |
+| Own Firebase project or Ludo's | Own (`housefull-tambola`) | The owner wants each game's data kept apart |
 | Server draws numbers, or players' devices | Players' devices | A server needs a paid plan |
 
 ## Rules
@@ -58,14 +58,13 @@ bulbs, and Tambola tickets drawn as old coloured cinema tickets that you stamp.
 
 ## Data
 
-Everything is under `housefull/` in Ludo's database, except the player's name, which both
-games share at `users/{uid}/name`.
+HouseFull has its own database, in Singapore.
 
-- `housefull/rooms/{code}/meta`: hostSlot, status, createdAt, seconds, tickets
-- `housefull/rooms/{code}/players/{slot}`: uid, name, photo, connected, seenAt
-- `housefull/rooms/{code}/game`: id, tickets/{slot}, live
-- `housefull/rooms/{code}/game/live`: by, n, called, at, wins, blocked, over
-- `housefull/rooms/{code}/chat`
-- `housefull/users/{uid}`: currentRoom, results
+- `rooms/{code}/meta`: hostSlot, status, createdAt, seconds, tickets
+- `rooms/{code}/players/{slot}`: uid, name, photo, connected, seenAt
+- `rooms/{code}/game`: id, tickets/{slot}, live
+- `rooms/{code}/game/live`: by, n, called, at, wins, blocked, over
+- `rooms/{code}/chat`
+- `users/{uid}`: name, currentRoom, results
 
-A Firebase database has one rules file, so the rules stay in `LUDO/database.rules.json`.
+The rules are in `database.rules.json`.
